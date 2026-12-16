@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "awx-customer": {
+      "type": "http",
+      "url": "https://app.automaticworx.com/api/v1/customer/mcp"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "automatic-works-customer",
+  "displayName": "Automatic Works Customer",
+  "version": "0.1.0",
+  "description": "Chat with AWX AI and review your AutomatiCworX conversation threads from Claude.",
+  "author": {
+    "name": "Ekkel AI F.Z.E",
+    "email": "ahsan@ekkel.ai"
+  },
+  "homepage": "https://app.automaticworx.com",
+  "repository": "https://github.com/Ekkel-AI-Private-Limited/automatic-works-customer-plugin-claude",
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://automaticworx.com/plugin-documentation",
+  "privacyPolicyUrl": "https://automaticworx.com/privacy-policy"
+}

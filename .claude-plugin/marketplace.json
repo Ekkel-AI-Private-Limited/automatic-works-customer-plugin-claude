@@ -1,0 +1,12 @@
+{
+  "name": "automaticworx-customer",
+  "owner": {
+    "name": "Ekkel AI F.Z.E"
+  },
+  "plugins": [
+    {
+      "name": "automatic-works-customer",
+      "source": "./"
+    }
+  ]
+}
